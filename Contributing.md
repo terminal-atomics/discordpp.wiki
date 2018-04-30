@@ -2,7 +2,7 @@
 
 
 ### In a few steps
-1. clone the repo with `git clone --branch dev git@github.com:BlogoText/blogotext.git`
+1. clone the repo with `git clone --branch dev git@github.com:terminal-atomics/discordpp.git`
 2. create a new branch `git checkout -b branch-name`
 3. do your work
 4. check your code (see below)
