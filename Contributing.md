@@ -3,7 +3,7 @@
 
 ### In a few steps
 1. Fork the repo
-2. clone the repo with `git clone --branch dev git@github.com:YOUR_USERNAME/discordpp.git`
+2. clone the repo with `git clone --branch dev git@github.com:terminal-atomics/discordpp.git`
 3. create a new branch `git checkout -b branch-name`
 4. do your work
 5. check your code (see below)
